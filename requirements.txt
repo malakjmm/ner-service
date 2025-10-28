@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+python-dotenv
+chromadb
+grpcio
+python-multipart
+pydantic
+requests
+pylint
+numpy
+pandas
+PyPDF2
+pymupdf
